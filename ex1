@@ -1,0 +1,13 @@
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Configurar visualizações
+plt.rcParams['figure.figsize'] = (10, 6)
+plt.rcParams['font.size'] = 12
+
+# Fixar seed para reprodutibilidade
+np.random.seed(42)
+
+print(" Bibliotecas carregadas com sucesso!")
+
+# 
